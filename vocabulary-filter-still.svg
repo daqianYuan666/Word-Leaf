@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="836" height="520" viewBox="0 0 836 520" role="img" aria-labelledby="title desc">
+<title id="title">Word Leaf · 一键筛选难词 / Filter recurring vocabulary</title>
+<desc id="desc">选择 9,001+ 后，本书由 62 个词条筛至 4 个。 Selecting 9,001+ narrows the list from 62 entries to four: basalt (5), fissure (4), spectrometer (3), methane (2).</desc>
+<style>text{font:16px -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Arial,sans-serif;fill:#233d32}.heading{font-size:20px;font-weight:650}.muted{fill:#576e5f;font-size:15px}.book,.word{font-family:Georgia,"Times New Roman",serif;font-weight:600;fill:#244d3d}.book{font-size:27px}.word{font-size:23px}.num{font-size:18px;font-variant-numeric:tabular-nums}.line{stroke:#e6ebe2}</style>
+<rect x="0" y="0" width="836" height="520" rx="14" fill="#f6f7f2"/>
+<text x="34" y="38" class="muted">当前书籍</text>
+<text x="108" y="40" class="book">Under the Ice</text>
+<rect x="15" y="56" width="806" height="150" rx="12" fill="#fffefa" stroke="#d7e0d3"/>
+<text x="35" y="87" class="heading">分级与词表</text>
+<rect x="35" y="100" width="69" height="31" rx="7" fill="#fffefa" stroke="#d9e2d5"/><text x="69.5" y="121" text-anchor="middle" style="fill:#506757">CEFR</text>
+<rect x="113" y="100" width="97" height="31" rx="7" fill="#fffefa" stroke="#d9e2d5"/><text x="161.5" y="121" text-anchor="middle" style="fill:#506757">考试词表</text>
+<rect x="219" y="100" width="97" height="31" rx="7" fill="#174f46" stroke="#174f46"/><text x="267.5" y="121" text-anchor="middle" style="fill:#ffffff">语料词频</text>
+<rect x="126" y="150" width="120" height="31" rx="15" fill="#fffefa" stroke="#d9e2d5"/><text x="186.0" y="171" text-anchor="middle" style="fill:#506757">1–3,000  52</text>
+<rect x="255" y="150" width="142" height="31" rx="15" fill="#fffefa" stroke="#d9e2d5"/><text x="326.0" y="171" text-anchor="middle" style="fill:#506757">3,001–6,000  3</text>
+<rect x="406" y="150" width="153" height="31" rx="15" fill="#fffefa" stroke="#d9e2d5"/><text x="482.5" y="171" text-anchor="middle" style="fill:#506757">6,001–9,000  3</text>
+<rect x="677" y="150" width="99" height="31" rx="15" fill="#fffefa" stroke="#d9e2d5"/><text x="726.5" y="171" text-anchor="middle" style="fill:#506757">未分级  0</text>
+<rect x="15" y="219" width="806" height="287" rx="12" fill="#fffefa" stroke="#d7e0d3"/>
+<text x="36" y="252" class="heading">词汇表</text>
+<rect x="662" y="234" width="136" height="35" rx="6" fill="#f8faf6" stroke="#d8dfd4"/>
+<text x="730" y="257" class="muted" text-anchor="middle">出现次数 ↓</text>
+<rect x="16" y="295" width="804" height="32" rx="0" fill="#f2f5ed"/>
+<text x="39" y="317" class="muted">单词</text>
+<text x="385" y="317" class="muted">语料词频</text>
+<text x="795" y="317" class="muted" text-anchor="end">次数</text>
+<rect x="16" y="327" width="804" height="42" rx="0" fill="#edf3e6"/>
+<rect x="16" y="327" width="3" height="42" rx="0" fill="#548166"/>
+<path class="line" d="M16 369h804m-804 42h804m-804 42h804"/>
+<g class="before" opacity="0">
+<rect x="35" y="150" width="82" height="31" rx="15" fill="#e0eddb" stroke="#a6c6a3"/><text x="76.0" y="171" text-anchor="middle" style="fill:#24583e">全部  62</text>
+<rect x="568" y="150" width="100" height="31" rx="15" fill="#fffefa" stroke="#d9e2d5"/><text x="618.0" y="171" text-anchor="middle" style="fill:#506757">9,001+  4</text>
+<text x="39" y="282" class="muted">共 62 个词条</text>
+<text x="39" y="355" class="word">the</text>
+<rect x="385" y="335" width="77" height="26" rx="6" fill="#e4efdd"/>
+<text x="424" y="353" text-anchor="middle" style="fill:#3f6b41">1–3,000</text>
+<text x="795" y="355" class="num" text-anchor="end">21</text>
+<text x="39" y="397" class="word">a</text>
+<rect x="385" y="377" width="77" height="26" rx="6" fill="#e4efdd"/>
+<text x="424" y="395" text-anchor="middle" style="fill:#3f6b41">1–3,000</text>
+<text x="795" y="397" class="num" text-anchor="end">5</text>
+<text x="39" y="439" class="word">basalt</text>
+<rect x="385" y="419" width="77" height="26" rx="6" fill="#f8ecd6"/>
+<text x="424" y="437" text-anchor="middle" style="fill:#88561c">9,001+</text>
+<text x="795" y="439" class="num" text-anchor="end">5</text>
+<text x="39" y="481" class="word">fissure</text>
+<rect x="385" y="461" width="77" height="26" rx="6" fill="#f8ecd6"/>
+<text x="424" y="479" text-anchor="middle" style="fill:#88561c">9,001+</text>
+<text x="795" y="481" class="num" text-anchor="end">4</text>
+</g>
+<g class="after">
+<rect x="35" y="150" width="82" height="31" rx="15" fill="#fffefa" stroke="#d9e2d5"/><text x="76.0" y="171" text-anchor="middle" style="fill:#506757">全部  62</text>
+<rect x="568" y="150" width="100" height="31" rx="15" fill="#e0eddb" stroke="#a6c6a3"/><text x="618.0" y="171" text-anchor="middle" style="fill:#24583e">9,001+  4</text>
+<text x="39" y="282" class="muted">共 4 个词条</text>
+<text x="39" y="355" class="word">basalt</text>
+<rect x="385" y="335" width="77" height="26" rx="6" fill="#f8ecd6"/>
+<text x="424" y="353" text-anchor="middle" style="fill:#88561c">9,001+</text>
+<text x="795" y="355" class="num" text-anchor="end">5</text>
+<text x="39" y="397" class="word">fissure</text>
+<rect x="385" y="377" width="77" height="26" rx="6" fill="#f8ecd6"/>
+<text x="424" y="395" text-anchor="middle" style="fill:#88561c">9,001+</text>
+<text x="795" y="397" class="num" text-anchor="end">4</text>
+<text x="39" y="439" class="word">spectrometer</text>
+<rect x="385" y="419" width="77" height="26" rx="6" fill="#f8ecd6"/>
+<text x="424" y="437" text-anchor="middle" style="fill:#88561c">9,001+</text>
+<text x="795" y="439" class="num" text-anchor="end">3</text>
+<text x="39" y="481" class="word">methane</text>
+<rect x="385" y="461" width="77" height="26" rx="6" fill="#f8ecd6"/>
+<text x="424" y="479" text-anchor="middle" style="fill:#88561c">9,001+</text>
+<text x="795" y="481" class="num" text-anchor="end">2</text>
+</g>
+<circle class="ring" cx="619" cy="168" r="16" fill="none" stroke="#277d66" stroke-width="2.2" opacity="0"/>
+<path class="pointer" opacity="0" d="M0 0l1 22 5.3-5.3 4.5 9 3.7-1.8-4.8-9.4 7.9-.5Z" fill="#253c32" stroke="white" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>
