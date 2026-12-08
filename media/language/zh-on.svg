@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="34" viewBox="0 0 106 34" role="img" aria-label="中文">
+  <path d="M1 32V7Q1 1 7 1h92q6 0 6 6v25Z" fill="#e7f1e9" stroke="#d5dfd7"/>
+  <path d="M1 32h104" stroke="#23715d" stroke-width="3"/>
+  <text x="53" y="22" text-anchor="middle" fill="#174f46" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', sans-serif" font-size="15" font-weight="680">中文</text>
+</svg>

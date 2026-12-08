@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 448" width="840" height="448" role="img" aria-labelledby="title desc">
+  <title id="title">Word Leaf · 导入书籍 / Import a book</title>
+  <desc id="desc">选择 Under the Ice.txt 并打开。词页统计出 104 个词次、62 个不同词条和 3 章。 Choose a file to see its word frequencies. The word “the” occurs 21 times, “a” and “basalt” 5 times each, and “fissure” 4 times.</desc>
+  <defs>
+    <linearGradient id="hero" x2=".96" y2=".26" gradientUnits="objectBoundingBox">
+      <stop stop-color="#103f39"/><stop offset="1" stop-color="#21604e"/>
+    </linearGradient>
+    <clipPath id="viewport"><rect x="1" y="1" width="838" height="446" rx="16"/></clipPath>
+    <clipPath id="content"><rect x="1" y="58" width="838" height="389"/></clipPath>
+    <g id="file">
+      <path d="M3 1h15l7 7v23H3z" fill="#fff" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+      <path d="M18 1v8h7M8 15h12M8 20h12M8 25h8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:17px;fill:#213c32}
+    .serif{font-family:"Iowan Old Style",Georgia,"Times New Roman",serif;font-weight:600}
+    .small{font-size:14px;fill:#566c60}.minor{font-size:15px;fill:#51695c}
+    .strong{font-weight:650}.rule{stroke:#e0e7dd}.tabular{font-variant-numeric:tabular-nums}
+    .home,.picker,.file-highlight,.active-open,.working,.pointer,.click{opacity:0}
+    @media (prefers-reduced-motion:no-preference){
+      .home{animation:home 12s linear infinite}.picker{animation:picker 12s linear infinite}
+      .file-highlight,.active-open{animation:select 12s linear infinite}
+      .working{animation:work 12s linear infinite}.result{animation:result 12s ease-out infinite}
+      .pointer{animation:pointer 12s ease-in-out infinite}
+      .click.choose{transform-origin:610px 237px;animation:choose 12s ease-out infinite}
+      .click.row{transform-origin:455px 197px;animation:row 12s ease-out infinite}
+      .click.open{transform-origin:603px 329px;animation:open 12s ease-out infinite}
+      .spinner{transform-origin:83px 365px;animation:spin .85s linear infinite}
+    }
+    @keyframes home{0%,58%{opacity:1}60%,100%{opacity:0}}
+    @keyframes picker{0%,16%{opacity:0;transform:translateY(5px)}18%,47%{opacity:1;transform:translateY(0)}49%,100%{opacity:0;transform:translateY(0)}}
+    @keyframes select{0%,30.5%{opacity:0}31%,100%{opacity:1}}
+    @keyframes work{0%,49%{opacity:0}50%,58%{opacity:1}60%,100%{opacity:0}}
+    @keyframes result{0%,58%{opacity:0;transform:translateY(10px)}62%,98%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+    @keyframes pointer{0%,4%{opacity:1;transform:translate(416px,283px)}14%,19%{opacity:1;transform:translate(610px,237px)}29%,33%{opacity:1;transform:translate(455px,197px)}44%,47%{opacity:1;transform:translate(603px,329px)}49%,100%{opacity:0;transform:translate(603px,329px)}}
+    @keyframes choose{0%,14%{opacity:0;transform:scale(.35)}15%{opacity:.95;transform:scale(.45)}18%,100%{opacity:0;transform:scale(1.55)}}
+    @keyframes row{0%,29.5%{opacity:0;transform:scale(.35)}30.5%{opacity:.95;transform:scale(.45)}34%,100%{opacity:0;transform:scale(1.55)}}
+    @keyframes open{0%,44%{opacity:0;transform:scale(.35)}45%{opacity:.95;transform:scale(.45)}48.5%,100%{opacity:0;transform:scale(1.55)}}
+    @keyframes spin{to{transform:rotate(360deg)}}
+  </style>
+  <rect x=".7" y=".7" width="838.6" height="446.6" rx="16" fill="#f6f7f2" stroke="#cbd9cb" stroke-width="1.4"/>
+  <g clip-path="url(#viewport)">
+    <path d="M1 1h838v57H1z" fill="#fffefa"/><path d="M1 58h838" class="rule"/>
+    <rect x="24" y="12" width="34" height="34" rx="9" fill="#174f46"/>
+    <g transform="translate(25 13)">
+      <path d="M5 6.5c5 0 8-.3 11 2.1v17c-3-2.2-6.3-2.4-11-2.3z" fill="#e8f2d9"/>
+      <path d="M18 8.5c2.3-2.9 5.2-4.5 9-5.4v16.4c-4.1 1.1-6.9 2.8-9 5.4z" fill="#b5d385"/>
+    </g>
+    <text x="69" y="37" font-size="22" class="strong">词页</text><text x="124" y="37" class="serif" style="font-size:23px;font-style:italic;fill:#49665a">Word Leaf</text>
+    <rect x="705" y="13" width="109" height="32" rx="7" fill="#fffefa" stroke="#d8e0d4"/>
+    <path d="M719 21h9v14l-4.5-3-4.5 3z" stroke="#466753" fill="none" stroke-width="1.6"/>
+    <text x="738" y="35" class="minor">生词本 0</text>
+    <g clip-path="url(#content)">
+      <g class="home" opacity="0">
+        <rect x="21" y="79" width="798" height="222" rx="17" fill="url(#hero)"/>
+        <text x="47" y="154" style="font-size:36px;font-weight:700;fill:white">阅读词汇分析</text>
+        <text x="48" y="192" style="fill:#e2eee3">把一本英文书整理成生词表。</text>
+        <text x="48" y="221" class="minor" style="fill:#d5e7d8">按难度和出现次数，选出值得先学的词。</text>
+        <rect x="393" y="104" width="399" height="173" rx="13" fill="#f7faf3"/>
+        <rect x="403" y="114" width="379" height="153" rx="10" fill="none" stroke="#a8bfa2" stroke-dasharray="5 5"/>
+        <path d="M427 168v9h30v-9m-15 1v-25m-8 8 8-8 8 8" fill="none" stroke="#37634f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="476" y="164" class="strong">拖放 EPUB、TXT 或 PDF 到这里</text>
+        <text x="476" y="190" class="small">PDF 支持可选中文字的页面</text>
+        <rect x="508" y="208" width="134" height="40" rx="8" fill="#174f46"/>
+        <text x="575" y="234" text-anchor="middle" style="fill:white" class="strong">选择文件</text>
+        <rect x="21" y="319" width="798" height="105" rx="12" fill="#fffefa" stroke="#d9e2d4"/>
+        <text x="48" y="353" class="small">示例节选</text>
+        <text x="47" y="392" class="serif" style="font-size:29px">The Lantern Keeper</text>
+      </g>
+      <g class="working" opacity="0">
+        <rect x="21" y="319" width="798" height="105" rx="12" fill="#eef4e9" stroke="#cbddc9"/>
+        <circle cx="83" cy="365" r="12" fill="none" stroke="#c7d6c2" stroke-width="3"/>
+        <path class="spinner" d="M71 365a12 12 0 0 1 15-11.6" fill="none" stroke="#42765c" stroke-width="3" stroke-linecap="round"/>
+        <text x="113" y="361" class="strong">正在整理词频与例句…</text>
+        <text x="113" y="387" class="small">Under the Ice.txt</text>
+      </g>
+      <g class="result">
+        <rect x="21" y="74" width="798" height="82" rx="12" fill="#fffefa" stroke="#d8e2d5"/>
+        <rect x="38" y="91" width="43" height="48" rx="7" fill="#eaf1e4"/>
+        <use href="#file" x="45" y="98" color="#55745e"/>
+        <text x="95" y="102" class="small">TXT / 当前书籍</text>
+        <text x="93" y="135" class="serif" style="font-size:27px">Under the Ice</text>
+        <g text-anchor="middle" class="tabular">
+          <path d="M426 93v44m130-44v44m128-44v44" class="rule"/>
+          <text x="491" y="112" class="serif" style="font-size:26px">104</text><text x="491" y="136" class="small">全文词次</text>
+          <text x="620" y="112" class="serif" style="font-size:26px">62</text><text x="620" y="136" class="small">不同词条</text>
+          <text x="748" y="112" class="serif" style="font-size:26px">3</text><text x="748" y="136" class="small">正文章节</text>
+        </g>
+        <rect x="21" y="169" width="798" height="259" rx="12" fill="#fffefa" stroke="#d8e2d5"/>
+        <path d="M41 192h3m6 0h15m-24 6h3m6 0h15m-24 6h3m6 0h15" fill="none" stroke="#53775e" stroke-width="1.8" stroke-linecap="round"/>
+        <text x="78" y="205" class="strong" style="font-size:20px">词汇表</text><text x="161" y="205" class="small">共 62 个词条</text>
+        <rect x="656" y="180" width="143" height="33" rx="6" fill="#fafbf7" stroke="#d9e3d6"/>
+        <text x="727" y="202" text-anchor="middle" class="minor">出现次数 ↓</text>
+        <path d="M22 222h796v35H22z" fill="#f2f5ed"/>
+        <g class="strong"><text x="43" y="246" class="minor">单词</text><text x="440" y="246" class="minor">语料词频</text><text x="788" y="246" class="minor" text-anchor="end">次数</text></g>
+        <path d="M22 257h796v41H22z" fill="#edf3e6"/><path d="M22 257h3v41h-3z" fill="#548166"/>
+        <path d="M22 298h796m-796 42h796m-796 42h796" class="rule"/>
+        <g class="serif" style="font-size:23px">
+          <text class="serif" style="font-size:23px" x="43" y="285">the</text><text class="serif" style="font-size:23px" x="43" y="327">a</text>
+          <text class="serif" style="font-size:23px" x="43" y="369">basalt</text><text class="serif" style="font-size:23px" x="43" y="411">fissure</text>
+        </g>
+        <g fill="#e5efdF"><rect x="437" y="267" width="83" height="23" rx="5"/><rect x="437" y="309" width="83" height="23" rx="5"/></g>
+        <g fill="#f8ecd9"><rect x="437" y="351" width="73" height="23" rx="5"/><rect x="437" y="393" width="73" height="23" rx="5"/></g>
+        <g text-anchor="middle">
+          <text x="478" y="284" class="small">1–3,000</text><text x="478" y="326" class="small">1–3,000</text>
+          <text x="473" y="368" class="small" style="fill:#805821">9,001+</text><text x="473" y="410" class="small" style="fill:#805821">9,001+</text>
+        </g>
+        <g text-anchor="end" class="tabular"><text x="788" y="285">21</text><text x="788" y="327">5</text><text x="788" y="369">5</text><text x="788" y="411">4</text></g>
+      </g>
+      <g class="picker" opacity="0">
+        <path d="M1 58h838v389H1z" fill="#153c32" fill-opacity=".23"/>
+        <rect x="124" y="95" width="592" height="274" rx="15" fill="#17332d" fill-opacity=".16"/>
+        <rect x="124" y="88" width="592" height="274" rx="15" fill="#fffefa" stroke="#b9c9bf"/>
+        <path d="M125 106q0-17 16-17h558q16 0 16 17v35H125z" fill="#f2f5ee"/><path d="M125 141h590" class="rule"/>
+        <circle cx="147" cy="116" r="5" fill="#dd877b"/><circle cx="164" cy="116" r="5" fill="#e8bea0"/><circle cx="181" cy="116" r="5" fill="#9eb795"/>
+        <path d="M338 111h10l3 3h13v10h-26z" fill="#8cabaa"/>
+        <text x="378" y="123" class="strong">Downloads</text>
+        <text x="154" y="171" class="small">Name</text>
+        <rect x="143" y="180" width="551" height="45" rx="6" fill="#f6f8f3"/>
+        <rect class="file-highlight" x="143" y="180" width="551" height="45" rx="6" fill="#dceaf8" stroke="#b5cee9"/>
+        <use href="#file" transform="translate(157 189) scale(.81)" color="#557568"/>
+        <text x="197" y="209" class="strong">Under the Ice.txt</text>
+        <path d="M125 303h590" class="rule"/>
+        <rect x="454" y="312" width="92" height="35" rx="7" fill="#fff" stroke="#cbd5ce"/><text x="500" y="335" text-anchor="middle">Cancel</text>
+        <rect x="559" y="312" width="132" height="35" rx="7" fill="#dce3de"/><rect class="active-open" x="559" y="312" width="132" height="35" rx="7" fill="#3478bd"/>
+        <text x="625" y="335" text-anchor="middle" style="fill:white" class="strong">Open</text>
+      </g>
+    </g>
+    <g fill="none" stroke="#64a789" stroke-width="2.5">
+      <circle class="click choose" opacity="0" cx="610" cy="237" r="15"/>
+      <circle class="click row" opacity="0" cx="455" cy="197" r="15"/>
+      <circle class="click open" opacity="0" cx="603" cy="329" r="15"/>
+    </g>
+    <path class="pointer" opacity="0" d="M0 0l2 22 5-5 5 10 4-2-5-10h8z" fill="#263d32" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+</svg>
