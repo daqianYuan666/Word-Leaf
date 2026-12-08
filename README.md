@@ -3,6 +3,14 @@
 读英文原著前，先背那些有难度、又会在书里反复遇见的词。  
 Before you start an English book, learn the harder words you’ll see again and again.
 
+![点选 9,001+，词表从 62 个词条缩到 4 个。Selecting the 9,001+ band narrows the list from 62 words to 4.](./vocabulary-filter.svg)
+
+在原创短文 *Under the Ice* 里，点一下 **9,001+** 就能筛出 4 个词。排在最前面的是 *basalt*（玄武岩），在文中出现了 5 次。  
+In *Under the Ice*, one click narrows 62 words to 4 in the **9,001+** band. *Basalt* comes first because it appears five times.
+
+*根据软件实际筛选结果绘制的操作演示 · Illustrated walkthrough using Word Leaf’s results.*  
+[查看静态图 · View the still image](./vocabulary-filter-still.svg)
+
 ## 中文
 
 同样是生词，一个在书里只出现一次，另一个出现了二十次。阅读前的时间有限，后一个更值得先背。Word Leaf 在浏览器里分析你选的 **EPUB、TXT 或文字版 PDF**，把一个词在通用英语里的常见程度和它在这本书里的出现次数放在一起，让你自己决定先学什么。
