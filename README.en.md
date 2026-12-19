@@ -1,6 +1,9 @@
 # Word Leaf
 
 [![切换到中文](./media/language/zh-off.svg)](./README.md) ![Current language: English](./media/language/en-on.svg)
+## [Try Word Leaf online →](https://daqianyuan666.github.io/Word-Leaf/Wordleaf.html)
+
+This is the online version. Try it directly in your browser—no download needed.
 
 Before you start an English book, learn the harder words you’ll see again and again.
 
