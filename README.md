@@ -1,6 +1,7 @@
 # Word Leaf · 词页
 
 ![当前语言：中文](./media/language/zh-on.svg) [![切换到 English](./media/language/en-off.svg)](./README.en.md)
+## [在线体验 →](https://daqianyuan666.github.io/Word-Leaf/Wordleaf.html)
 
 读英文原著前，先背那些有难度、又会在书里反复遇见的词。
 
